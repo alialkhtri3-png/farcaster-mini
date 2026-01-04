@@ -1,7 +1,23 @@
-node_modules
-.next
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
 .env
 .env.*
-.cache
-.npm
+
+# Caches
+.cache/
+.npm/
+
+# Ngrok
 .ngrok
+ngrok-v3-stable-linux-arm64.zip
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
