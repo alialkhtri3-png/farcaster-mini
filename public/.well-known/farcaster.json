@@ -2,73 +2,7 @@
   "miniapp": {
     "version": "1",
     "name": "Farcaster Mini",
-    "iconUrl": "https://placehold.co/1024x1024/png",
-    "homeUrl": "http://localhost:3000",
-    "subtitle": "Demo Mini App",
-    "description": "My first Farcaster Mini App"
-  }
-}
-import { createFrame } from "@farcaster/frame-sdk";
-
-export const frame = createFrame({
-  baseUrl: process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
-});
-
-نسخ التعليمات البرمجية
-Tsx
-import { frame } from "@/lib/farcaster";
-import { headers } from "next/headers";
-
-export const dynamic = "force-dynamic";
-
-export default async function Home() {
-  const headersList = headers();
-
-  // Farcaster يرسل هذا الهيدر عند POST
-  const isPost = headersList.get("content-type")?.includes("application/json");
-
-  const html = frame.render({
-    image: (
-      <div
-        style={{
-          display: "flex",
-          background: isPost ? "#16a34a" : "#0f172a",
-          color: "white",
-          width: "100%",
-          height: "100%",
-          alignItems: "center",
-          justifyContent: "center",
-          fontSize: 48,
-          fontWeight: "bold",
-        }}
-      >
-        {isPost ? "Button Clicked ✅" : "Farcaster Mini 🚀"}
-      </div>
-    ),
-    buttons: isPost
-      ? [
-          {
-            label: "Back",
-            action: "post",
-          },
-        ]
-      : [
-          {
-            label: "Click me",
-            action: "post",
-          },
-        ],
-  });
-
-  return html;
-}
-
-
-{
-  "miniapp": {
-    "version": "1",
-    "name": "Farcaster Mini",
-    "homeUrl": "http://localhost:3001",
+    "homeUrl": "https://florence-sensitive-ross-chance.trycloudflare.com",
     "iconUrl": "https://placehold.co/1024x1024/png",
     "splashBackgroundColor": "#0f172a",
     "subtitle": "Demo Mini App",
@@ -77,3 +11,4 @@ export default async function Home() {
     "tags": ["demo", "miniapp", "farcaster"]
   }
 }
+

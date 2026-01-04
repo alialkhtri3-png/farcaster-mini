@@ -1,0 +1,12 @@
+
+{
+  "miniapp": {
+    "version": "1",
+    "name": "Farcaster Mini",
+    "homeUrl": "https://florence-sensitive-ross-chance.trycloudflare.com",
+    "iconUrl": "https://placehold.co/1024x1024/png",
+    "splashBackgroundColor": "#0f172a",
+    "subtitle": "Demo Mini App",
+    "description": "My first Farcaster Mini App",
+    "primaryCategory": "developer-tools",
+    "tags": ["demo", "miniapp", "farcaste

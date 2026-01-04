@@ -1,35 +1,31 @@
-import { frame } from "@/lib/farcaster";
+"use client";
 
-export const dynamic = "force-dynamic";
+import { useEffect, useState } from "react";
+import { sdk } from "@farcaster/frame-sdk";
 
-export default async function Home() {
-  const html = frame.render({
-    image: (
-      <div
-        style={{
-          display: "flex",
-          background: "#0f172a",
-          color: "white",
-          width: "100%",
-          height: "100%",
-          alignItems: "center",
-          justifyContent: "center",
-          fontSize: 48,
-          fontWeight: "bold",
-        }}
-      >
-        Farcaster Mini 🚀
-      </div>
-    ),
-    buttons: [
-      {
-        label: "Click me",
-        action: "post",
-      },
-    ],
-  });
+export default function Home() {
+  const [username, setUsername] = useState<string | null>(null);
 
-  return html;
+  useEffect(() => {
+    sdk.actions.ready();
+
+    sdk.context.then((ctx) => {
+      if (ctx?.user?.username) {
+        setUsername(ctx.user.username);
+      }
+    });
+  }, []);
+
+  return (
+    <main style={{ padding: 24 }}>
+      <h1>🚀 Farcaster Mini App</h1>
+
+      {username ? (
+        <p>مرحباً @{username}</p>
+      ) : (
+        <p>مرحباً بك داخل Farcaster</p>
+      )}
+    </main>
+  );
 }
-
 
