@@ -159,14 +159,21 @@ https://github.com/alialkhtri3-png/farcaster-mini
 
 ## Current Release
 
-Latest verified Git commit:
+Latest verified commit:
+
+```text
+4902535
+docs: update Farcaster Mini App README
+```
+
+The GitHub `main` branch contains this commit.
+
+The previous SDK migration commit is:
 
 ```text
 f97f709
 fix(farcaster): migrate page to miniapp sdk
 ```
-
-The GitHub `main` branch contains this commit.
 
 ## License
 
