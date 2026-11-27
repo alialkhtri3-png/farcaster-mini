@@ -159,21 +159,13 @@ https://github.com/alialkhtri3-png/farcaster-mini
 
 ## Current Release
 
-Latest verified commit:
-
-```text
-4902535
-docs: update Farcaster Mini App README
-```
+Latest verified commit: `7103d44` — fix: align ESLint config with Next.js 15.
 
 The GitHub `main` branch contains this commit.
 
-The previous SDK migration commit is:
+Previous documentation commit: `4902535` — docs: update Farcaster Mini App README.
 
-```text
-f97f709
-fix(farcaster): migrate page to miniapp sdk
-```
+Previous SDK migration commit: `f97f709` — fix(farcaster): migrate page to miniapp sdk.
 
 ## License
 
